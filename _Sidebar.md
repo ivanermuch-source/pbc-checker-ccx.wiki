@@ -1,6 +1,6 @@
 **pbc-checker-ccx**
 
-- [[Обзор]|[https://github.com/ivanermuch-source/pbc-checker-ccx/wiki]
+- [[Обзор]|[https://github.com/ivanermuch-source/pbc-checker-ccx/wiki]]
 - [[1.-Установка|Установка]]
 - [[2.-CLI-справка|CLI-справка]]
 - [[3.-Форматы-входных-файлов|Форматы файлов]]
