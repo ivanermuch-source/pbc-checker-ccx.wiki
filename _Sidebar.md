@@ -1,7 +1,7 @@
 **pbc-checker-ccx**
 
-- [[Обзор|[https://github.com/ivanermuch-source/pbc-checker-ccx/wiki]]
-- [[1.-Установка|Установка]]
+- [[Обзор|https://github.com/ivanermuch-source/pbc-checker-ccx/wiki]]
+- [[1.-Установка|https://github.com/ivanermuch-source/pbc-checker-ccx/wiki/1.-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0]]
 - [[2.-CLI-справка|CLI-справка]]
 - [[3.-Форматы-входных-файлов|Форматы файлов]]
 - [[4.-Python-API|Python API]]
